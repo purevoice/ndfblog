@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+
+  {{#if googleSiteVerification}}
+  <meta name="google-site-verification" content="{{ googleSiteVerification }}">
+  {{/if}}
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  {{#if featuredImageAbs}}<meta property="og:image" content="{{ featuredImageAbs }}">{{/if}}
+
+  <link rel="canonical" href="{{ canonicalUrl }}">
+
+  {{#if analyticsId}}
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W3RCZXZZ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6MDD35XSPT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6MDD35XSPT');
+</script>
+
+  {{/if}}
+</head>
+<body>
+  {{#if analyticsId}}
+  <noscript>
+    <iframe
+      src="https://www.googletagmanager.com/ns.html?id={{ analyticsId }}"
+      height="0"
+      width="0"
+      style="display:none;visibility:hidden"
+    ></iframe>
+  </noscript>
+  {{/if}}
+
+  <header class="masthead">
+  <div class="wrap">
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-input" />
+
+    <label for="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <a class="masthead-brand" href="/">{{ siteName }}</a>
+
+    {{#if tagline}}
+    <p class="masthead-tagline">{{ tagline }}</p>
+    {{/if}}
+
+    <nav class="masthead-nav">
+      {{ navLinks }}
+    </nav>
+  </div>
+</header>
+
+  <main class="wrap">
+    <div class="layout">
+      <div class="layout-content">
+        {{ content }}
+      </div>
+
+      <aside class="sidebar">
+        {{ sidebar }}
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© {{ year }} {{ siteName }}</p>
+      {{#if footerText}}<p class="footer-note">{{ footerText }}</p>{{/if}}
+    </div>
+  </footer>
+</body>
+</html>
