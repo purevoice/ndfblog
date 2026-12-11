@@ -6,7 +6,6 @@ date: "2026-12-10"
 category: "Business"
 featuredImage: https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1a537f-1796887423.jpg
 ---
-
 Nvidia has cut CEO Jensen Huang's base salary to $1 per year through early 2028 and barred him from receiving cash or equity incentives during that period, according to a company filing on Wednesday. The move follows a scandal over Huang's extramarital affair with a woman accused by some U.S. officials of having ties to Chinese intelligence — an allegation China rejects.
 
 Huang also gave up unvested equity awards worth roughly $189 million when he briefly stepped down last month, the filing showed. He was restored to the board after U.S. President Donald Trump intervened.
